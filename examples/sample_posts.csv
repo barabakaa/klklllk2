@@ -1,0 +1,10 @@
+id,account,created_at,text,url
+1,@maintainerlab,2026-05-28T10:00:00Z,"Open source maintainers need better AI code review, but the workflow must stay transparent.",https://example.invalid/posts/1
+2,@ossnotes,2026-05-28T11:15:00Z,"Codex looks promising for issue triage and tests. Human review still matters.",https://example.invalid/posts/2
+3,@datacare,2026-05-28T12:20:00Z,"Please do not normalize scraping. Use exports or official API access and respect privacy.",https://example.invalid/posts/3
+4,@buildwatch,2026-05-29T09:00:00Z,"The release was blocked by a nasty regression, but the new CI checks caught it early.",https://example.invalid/posts/4
+5,@smallteamdev,2026-05-29T14:30:00Z,"API limits are frustrating when maintainers need to audit community feedback quickly.",https://example.invalid/posts/5
+6,@maintainerlab,2026-05-30T08:45:00Z,"Great docs and reliable tests make open source projects easier to trust.",https://example.invalid/posts/6
+7,@releaseops,2026-05-30T16:05:00Z,"I love small release notes that explain risk, fixed bugs, and remaining caveats.",https://example.invalid/posts/7
+8,@skepticdev,2026-05-31T07:10:00Z,"Sentiment dashboards can be misleading if they hide sample size or matched terms.",https://example.invalid/posts/8
+

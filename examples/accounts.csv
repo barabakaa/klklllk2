@@ -1,0 +1,8 @@
+account,display_name,group,expected_topics,priority,notes
+@maintainerlab,Maintainer Lab,oss-maintainers,open_source_ai;release_quality,high,Core maintainer-focused account with practical OSS workflow posts.
+@ossnotes,OSS Notes,oss-research,open_source_ai,medium,Tracks open-source tooling and maintainer productivity.
+@datacare,Data Care,policy-watch,platform_risk,high,Privacy and platform-compliance oriented account.
+@buildwatch,Build Watch,release-engineering,release_quality,medium,Release process and CI reliability commentary.
+@smallteamdev,Small Team Dev,indie-maintainers,platform_risk;open_source_ai,medium,Small-team operational pain points.
+@releaseops,Release Ops,release-engineering,release_quality,medium,Release notes and risk communication.
+@skepticdev,Skeptic Dev,analysis-critics,open_source_ai,low,Useful counter-signal for dashboards and sample-size caveats.

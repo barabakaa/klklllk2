@@ -1,0 +1,2 @@
+"""Optional data-source adapters."""
+

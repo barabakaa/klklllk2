@@ -1,0 +1,9 @@
+[topic.open_source_ai]
+keywords = ["open source", "OSS", "Codex", "AI code review", "maintainer"]
+
+[topic.platform_risk]
+keywords = ["API limits", "scraping", "rate limit", "terms", "privacy"]
+
+[topic.release_quality]
+keywords = ["release", "CI", "tests", "bug", "regression"]
+
